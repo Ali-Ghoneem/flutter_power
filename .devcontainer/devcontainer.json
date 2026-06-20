@@ -1,0 +1,15 @@
+{
+    "name": "Flutter cloud environment",
+    "image": "ghcr.io/cirruslabs/flutter:latest",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "Dart-Code.flutter",
+                "Dart-Code.dart"
+            ]
+        }
+    },
+    "forwardPorts": [
+        3000
+    ]
+}
